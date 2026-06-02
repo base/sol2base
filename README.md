@@ -37,8 +37,8 @@
 
 1. clone the repo:
 ```bash
-git clone https://github.com/Jnix2007/terminally-onchain.git
-cd terminally-onchain
+git clone https://github.com/base/sol2base.git
+cd sol2base
 ```
 
 2. install dependencies:
